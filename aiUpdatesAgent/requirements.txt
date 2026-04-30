@@ -1,0 +1,12 @@
+
+groq 
+langchain 
+langchain_community 
+langchain_groq 
+langgraph
+langsmith
+python-dotenv
+langchain-tavily
+fastapi
+uvicorn
+psycopg2
